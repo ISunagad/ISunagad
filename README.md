@@ -8,7 +8,7 @@
 
 Корпоративная автоматизация · Интеграции · Данные
 
-[**Портфолио**](https://isunagad.github.io/) · [**Исходный код**](https://github.com/ISunagad/ISunagad.github.io) · [**Написать**](mailto:sunagatov.i@outlook.com)
+[**Портфолио**](https://isunagad.github.io/) · [**Написать**](mailto:sunagatov.i@outlook.com)
 
 </div>
 
@@ -36,7 +36,6 @@
 ## Портфолио
 
 - [Личный сайт](https://isunagad.github.io/) — профиль, опыт, образование и стек.
-- [Исходный код сайта](https://github.com/ISunagad/ISunagad.github.io) — адаптивный сайт на HTML, CSS и JavaScript с интерактивной игрой.
 
 ## Связаться
 
