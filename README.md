@@ -37,6 +37,16 @@
 
 - [Личный сайт](https://isunagad.github.io/) — профиль, опыт, образование и стек.
 
+## English summary
+
+Systems Analyst focused on industrial automation and enterprise integrations. I translate business needs into requirements, process models and API specifications, and support delivery and acceptance.
+
+- **Modeling** — BPMN, UML, ERD
+- **Integration** — REST, SOAP, OpenAPI, Kafka
+- **Data** — SQL, PostgreSQL, MongoDB, Redis
+
+[Portfolio](https://isunagad.github.io/)
+
 ## Связаться
 
 [Написать по email](mailto:sunagatov.i@outlook.com) · [Портфолио](https://isunagad.github.io/)
