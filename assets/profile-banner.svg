@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8efe2"/><stop offset="1" stop-color="#e4d3c5"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#b6c4c3"/><stop offset="1" stop-color="#657d82"/></linearGradient>
+ <linearGradient id="fade" x2="1" y2="0"><stop stop-color="#f8efe2" stop-opacity=".95"/><stop offset="1" stop-color="#f8efe2" stop-opacity="0"/></linearGradient>
+ <g id="gate" fill="#9e3434"><path d="M-112 -108 Q0 -88 112 -108 L107 -96 Q0 -78 -107 -96Z" fill="#342e30"/><path d="M-99 -95 Q0 -80 99 -95 L94 -85 Q0 -70 -94 -85Z"/><path d="M-85 -75H85V-65H-85Z M-59 -84L-48 -84 -52 0 -66 0Z M48 -84L59 -84 66 0 52 0Z M-5 -81H5V-68H-5Z"/><path d="M-67 -6H-50V1H-67Z M50 -6H67V1H50Z" fill="#49383a"/></g>
+ <g id="flower" fill="#df8899"><ellipse cy="-5" rx="3.3" ry="5.6"/><ellipse cy="-5" rx="3.3" ry="5.6" transform="rotate(72)"/><ellipse cy="-5" rx="3.3" ry="5.6" transform="rotate(144)"/><ellipse cy="-5" rx="3.3" ry="5.6" transform="rotate(216)"/><ellipse cy="-5" rx="3.3" ry="5.6" transform="rotate(288)"/><circle r="2" fill="#9e3434"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V360H0Z"/>
+<circle cx="1000" cy="73" r="44" fill="#c86454" opacity=".8"/>
+<path d="M0 214 110 169 195 190 313 141 420 187 545 156 635 188 771 126 865 185 983 145 1090 180 1200 136V250H0Z" fill="#c8c0b9"/>
+<path d="M475 226 603 194 716 216 851 94 958 213 1035 186 1150 211 1200 192V252H0V228Z" fill="#9aa7a7"/>
+<path d="m785 153 66-59 65 72-36-17-23 8-20-18-20 19Z" fill="#f3e8da"/>
+<path d="M0 232 Q175 206 345 229 T700 219 T1200 218V263H0Z" fill="#788e90"/>
+<path d="M0 245H1200V360H0Z" fill="url(#water)"/>
+<g opacity=".22" transform="translate(1030 248) scale(1.05 -0.83)"><use href="#gate"/></g>
+<g transform="translate(1030 245) scale(1.05)"><use href="#gate"/></g>
+<g fill="none" stroke="#e9e3d8" opacity=".55"><path d="M640 261h235m-100 10h300m-372 13h155m127 8h170m-510 17h260m112 15h180m-420 12h160m-360 13h180"/></g>
+<path fill="url(#fade)" d="M0 0H810V245H0Z"/>
+<g stroke="#573c3c" fill="none" stroke-linecap="round"><path stroke-width="8" d="M-15 28Q65 39 130 14T278 -9"/><path stroke-width="4" d="M47 29Q81 64 148 72T232 99 M104 22Q146 42 204 38T309 55 M155 12Q196 10 227 24"/><path stroke-width="2" d="M108 64l20 30m29-21 25-12m19 15 20-12m-48-25 16 21m44-20 24-13"/></g>
+<use href="#flower" transform="translate(18 29) rotate(0) scale(0.7)"/><use href="#flower" transform="translate(44 34) rotate(29) scale(0.8799999999999999)"/><use href="#flower" transform="translate(68 47) rotate(58) scale(1.06)"/><use href="#flower" transform="translate(96 60) rotate(87) scale(0.7)"/><use href="#flower" transform="translate(121 74) rotate(116) scale(0.8799999999999999)"/><use href="#flower" transform="translate(144 72) rotate(145) scale(1.06)"/><use href="#flower" transform="translate(164 81) rotate(174) scale(0.7)"/><use href="#flower" transform="translate(190 83) rotate(203) scale(0.8799999999999999)"/><use href="#flower" transform="translate(216 96) rotate(232) scale(1.06)"/><use href="#flower" transform="translate(125 24) rotate(261) scale(0.7)"/><use href="#flower" transform="translate(154 35) rotate(290) scale(0.8799999999999999)"/><use href="#flower" transform="translate(182 39) rotate(319) scale(1.06)"/><use href="#flower" transform="translate(208 38) rotate(348) scale(0.7)"/><use href="#flower" transform="translate(240 43) rotate(377) scale(0.8799999999999999)"/><use href="#flower" transform="translate(270 48) rotate(406) scale(1.06)"/><use href="#flower" transform="translate(302 55) rotate(435) scale(0.7)"/><use href="#flower" transform="translate(186 13) rotate(464) scale(0.8799999999999999)"/><use href="#flower" transform="translate(219 20) rotate(493) scale(1.06)"/><use href="#flower" transform="translate(130 92) rotate(522) scale(0.7)"/><use href="#flower" transform="translate(225 65) rotate(551) scale(0.8799999999999999)"/>
+<g fill="#283940" font-family="Georgia, 'Times New Roman', serif"><text x="66" y="130" font-size="46" font-weight="bold">Ilgiz Sunagatov</text><text x="68" y="169" font-size="23">Systems Analyst</text></g>
+<path d="M68 185h54" stroke="#9e3434" stroke-width="3"/>
+<text x="68" y="211" font-size="16" fill="#43555b" font-family="Arial, sans-serif">Industrial Systems · Integration · Data</text>
+</svg>
